@@ -1,3 +1,5 @@
+// basic types
+
 package main
 
 import (
@@ -5,6 +7,10 @@ import (
 )
 
 func main() {
+	var a int
+	a = 5
+	var f = 2.01
 
-	fmt.Println("Hello, World!")
+	fmt.Printf("Hello, World! %v", a)
+	fmt.Printf("%8T, %[1]v", f)
 }
