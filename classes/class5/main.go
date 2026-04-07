@@ -15,10 +15,13 @@ import (
 	"bufio"
 	"fmt"
 	"os"
-	//"sort"
+	"sort"
 )
 
 func main() {
+
+	s := string("string")
+	fmt.Println(len(s), s)
 
 	scan := bufio.NewScanner(os.Stdin)
 	words := make(map[string]int)
@@ -30,6 +33,26 @@ func main() {
 	}
 
 	fmt.Println(len(words), "unique words")
+
+	type kv struct {
+		key string
+		val int
+	}
+
+	var ss []kv
+
+	for k, v := range words {
+		ss = append(ss, kv{k, v})
+	}
+
+	sort.Slice(ss, func(i, j int) bool {
+		return ss[i].val > ss[j].val
+	})
+	for _, s := range ss[:3] {
+		fmt.Println(s.key, "appears", s.val, "times")
+	}
 }
 
 // maps
+// maps are passed by reference
+// The type used for the key must have == and != defined(not slices, maps, functions)
