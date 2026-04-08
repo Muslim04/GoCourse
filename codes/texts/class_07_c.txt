@@ -1,0 +1,20 @@
+here is the new line
+here is the new line b
+12 345
+0xc 159
+1.200000 3.45
+
+|    12|   345|
+|000012|000345|
+|12    |345   |
+|  1.20|  3.45|
+[]int
+[1 2 3]
+[]int{1, 2, 3}
+[3]int32
+['a' 'b' 'c']
+[97 98 99]
+[3]int32{97, 98, 99}
+map[string]int
+map[and:1 or:2]
+map[string]int{"and":1, "or":2}
