@@ -1,7 +1,0 @@
-This is a simple text text with some 
-duplicate duplicate words. It is meant 
-meant to show how repetition repetition 
-looks in a sentence sentence. Sometimes 
-sometimes duplicate words words appear by 
-mistake mistake, and they can be 
-removed removed during editing editing.
